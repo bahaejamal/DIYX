@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    
+    <title>dashboard</title>
+</head>
+<body>
+<style>
+body {
+    font-family: Arial;
+    background: #f5f5f5;
+    padding: 20px;
+  }
+
+  .faq {
+    background: white;
+    padding: 15px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+  }
+
+  .question {
+    font-weight: bold;
+    cursor: pointer;
+    color: #007aff;
+  }
+
+  .answer {
+    padding: 10px;
+    display: none;
+    margin-top: 10px;
+    color: #333;
+  }
+</style>
+
+
+
+
+
+    <div id="head">
+
+       <h1>DIY-X</h1>
+    </div>
+
+<h2 style="text-align: center; margin: 10px;">Click On Your Problem</h2>
+
+
+<!-- FAQ 1 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(0)">1. Why is my Android phone slow?</div>
+  <div class="answer">
+    <ul>
+      <li>Close recent apps running in the background.</li>
+      <li>Restart your phone.</li>
+      <li>Clear cache from Settings → Storage → Cached data.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 2 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(1)">2. Why does battery drain fast?</div>
+  <div class="answer">
+    <ul>
+      <li>Enable Battery Saver: Settings → Battery → Battery Saver ON.</li>
+      <li>Turn off background apps and location services.</li>
+      <li>Reduce screen brightness.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 3 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(2)">3. Wi-Fi connected but no internet?</div>
+  <div class="answer">
+    <ul>
+      <li>Toggle Airplane Mode ON/OFF.</li>
+      <li>Forget the network and reconnect.</li>
+      <li>Restart the router.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 4 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(3)">4. Apps keep crashing?</div>
+  <div class="answer">
+    <ul>
+      <li>Update the app via Google Play Store.</li>
+      <li>Clear app cache or reinstall the app.</li>
+      <li>Restart the phone.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 5 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(4)">5. Touch screen not responding?</div>
+  <div class="answer">
+    <ul>
+      <li>Restart your phone.</li>
+      <li>Remove screen protector if it blocks touch.</li>
+      <li>Update Android to latest version.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 6 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(5)">6. Bluetooth not connecting?</div>
+  <div class="answer">
+    <ul>
+      <li>Forget the device and reconnect.</li>
+      <li>Toggle Bluetooth OFF/ON.</li>
+      <li>Restart your phone.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 7 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(6)">7. Phone overheating?</div>
+  <div class="answer">
+    <ul>
+      <li>Close heavy apps running in background.</li>
+      <li>Remove phone case temporarily.</li>
+      <li>Keep phone away from direct sunlight or heat sources.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 8 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(7)">8. Notifications not showing?</div>
+  <div class="answer">
+    <ul>
+      <li>Enable notifications for the app in Settings → Apps → Notifications.</li>
+      <li>Check Do Not Disturb mode and turn it off.</li>
+      <li>Restart your phone.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 9 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(8)">9. Camera not working?</div>
+  <div class="answer">
+    <ul>
+      <li>Restart your phone.</li>
+      <li>Clear camera app cache.</li>
+      <li>Close other apps that may be using the camera.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 10 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(9)">10. Sound not working?</div>
+  <div class="answer">
+    <ul>
+      <li>Check if phone is in Silent mode.</li>
+      <li>Increase volume using buttons.</li>
+      <li>Restart your phone.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 11 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(10)">11. Phone freezes / lags?</div>
+  <div class="answer">
+    <ul>
+      <li>Restart the phone.</li>
+      <li>Close background apps.</li>
+      <li>Clear cache partition if available.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 12 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(11)">12. Phone not charging?</div>
+  <div class="answer">
+    <ul>
+      <li>Check charging cable and adapter.</li>
+      <li>Clean charging port.</li>
+      <li>Try restarting the phone.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 13 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(12)">13. Google Play Store not working?</div>
+  <div class="answer">
+    <ul>
+      <li>Clear Play Store cache: Settings → Apps → Google Play Store → Clear Cache.</li>
+      <li>Check your Google account.</li>
+      <li>Restart your phone.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 14 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(13)">14. Mobile data not working?</div>
+  <div class="answer">
+    <ul>
+      <li>Toggle mobile data OFF/ON.</li>
+      <li>Check APN settings.</li>
+      <li>Restart the phone.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FAQ 15 -->
+<div class="faq">
+  <div class="question" onclick="toggleAnswer(14)">15. Apps not installing?</div>
+  <div class="answer">
+    <ul>
+      <li>Check storage space.</li>
+      <li>Clear Play Store cache.</li>
+      <li>Restart your phone and try again.</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+  function toggleAnswer(index) {
+    let answers = document.getElementsByClassName("answer");
+
+    if (answers[index].style.display === "block") {
+      answers[index].style.display = "none";
+    } else {
+      answers[index].style.display = "block";
+    }
+  }
+</script>
+
+
+<div id="foot">
+  <p>All Rights Reserved For DIY-X <span id="year"></span></p>
+
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
